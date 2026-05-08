@@ -42,11 +42,11 @@ Complete el código C++ del recorrido inorden:
 
 ```cpp
 void inorden(Nodo* raiz) {
-    if (raiz == nullptr) return;
-    _____________(raiz->izquierda);
-    cout << raiz->dato << " ";
-    _____________(raiz->derecha);
+   if (raiz == nullptr) return;
+   inorden(raiz->izquierda); // Subárbol izquierdo
+   cout << raiz->dato << " ";
+   inorden(raiz->derecha); // Subárbol derecho
 }
-```
 
+```
 Respuesta esperada: inorden
